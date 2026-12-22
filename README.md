@@ -6,7 +6,7 @@ ClassPulse AI is an offline-first classroom intelligence application that automa
 
 ## Live Demo
 
-- **Frontend URL (Shared):** [https://ais-pre-dj43t4vfxb32ycradofi63-1035623629872.asia-east1.run.app](https://ais-pre-dj43t4vfxb32ycradofi63-1035623629872.asia-east1.run.app)
+- **Frontend URL (Shared):** https://classpulse-ai-9937.ai.studio/
 - **Development Preview URL:** [https://ais-dev-dj43t4vfxb32ycradofi63-1035623629872.asia-east1.run.app](https://ais-dev-dj43t4vfxb32ycradofi63-1035623629872.asia-east1.run.app)
 
 > The live workspace boots directly into an interactive classroom simulation with no camera or microphone permissions required. You can switch to live local browser sensors at any time from the Attendance Tracker or Engagement & Audio modules.
